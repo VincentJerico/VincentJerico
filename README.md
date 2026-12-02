@@ -44,9 +44,9 @@ vincentjerico@github ~ $ cat now.txt
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=playwright%2Cts%2Cjs%2Cnodejs%2Cpostman%2Csqlite%2Cgithubactions%2Cdocker%2Cgit%2Cbash%2Caws&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=playwright%2Cts%2Cjs%2Cnodejs%2Cpostman%2Csqlite%2Cgithubactions%2Cdocker%2Cgit%2Cbash%2Caws&theme=light" />
-    <img alt="Playwright, TypeScript, JavaScript, Node.js, Postman, SQLite, GitHub Actions, Docker, Git, Bash, AWS" src="https://skillicons.dev/icons?i=playwright%2Cts%2Cjs%2Cnodejs%2Cpostman%2Csqlite%2Cgithubactions%2Cdocker%2Cgit%2Cbash%2Caws&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cnodejs%2Cpostman%2Csqlite%2Cgithubactions%2Cdocker%2Cgit%2Cbash%2Caws&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cnodejs%2Cpostman%2Csqlite%2Cgithubactions%2Cdocker%2Cgit%2Cbash%2Caws&theme=light" />
+    <img alt="TypeScript, JavaScript, Node.js, Postman, SQLite, GitHub Actions, Docker, Git, Bash, AWS" src="https://skillicons.dev/icons?i=ts%2Cjs%2Cnodejs%2Cpostman%2Csqlite%2Cgithubactions%2Cdocker%2Cgit%2Cbash%2Caws&theme=light" />
   </picture>
 </p>
 
