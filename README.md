@@ -1,21 +1,13 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/sun-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/sun-light.svg" />
-    <img alt="The sun Icarus reached for" width="180" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/sun-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/scene-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/scene-light.svg" />
+    <img alt="VJ — QA engineer. One continuous fall: sun above, feathers drifting over the whole page, Icarus falling at the bottom." width="900" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/scene-light.svg" />
   </picture>
 </p>
 
-<h1 align="center">Hey, I'm VJ 👋</h1>
-
-<p align="center">
-  QA Engineer @ BossLabs.AI · Cavite, Philippines<br />
-  I like figuring out why things break.
-</p>
-
-<p align="center"><em>Icarus flew too close to the sun. I fly too close to the edge case.</em></p>
-
----
+<details>
+<summary>Read as text · links</summary>
 
 ## [ ABOUT ]
 
@@ -34,14 +26,6 @@ vincentjerico@github ~ $ cat now.txt
   Latest: fixed PERF-001 in TaskFlow and re-tested it with k6. Next: the cloud.
 ```
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-light.svg" />
-    <img alt="Feathers shedding from wax wings" width="800" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-light.svg" />
-  </picture>
-</p>
-
 ## [ STACK ]
 
 | TESTING | AUTOMATION | API | DATA | CLOUD / DEVOPS | SECURITY |
@@ -59,14 +43,6 @@ vincentjerico@github ~ $ cat now.txt
 </p>
 
 <sub>+ k6 · Vitest · Supertest · Zod · axe-core · OWASP ZAP · Trivy</sub>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-light.svg" />
-    <img alt="" width="800" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-light.svg" />
-  </picture>
-</p>
 
 ## [ CONTRIBUTIONS ]
 
@@ -97,16 +73,8 @@ vincentjerico@github ~ $ cat now.txt
   </a>
 </p>
 
----
-
 ```
 vincentjerico@github ~ $ ▮
 ```
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/icarus-figure-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/icarus-figure-light.svg" />
-    <img alt="Icarus falling, wings spread, head first toward the ground" width="420" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/icarus-figure-light.svg" />
-  </picture>
-</p>
+</details>
