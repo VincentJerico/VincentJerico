@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/sun-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/sun-light.png" />
-    <img alt="The sun Icarus reached for" width="180" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/sun-light.png" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/sun-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/sun-light.svg" />
+    <img alt="The sun Icarus reached for" width="180" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/sun-light.svg" />
   </picture>
 </p>
 
@@ -36,9 +36,9 @@ vincentjerico@github ~ $ cat now.txt
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-light.png" />
-    <img alt="Feathers shedding from wax wings" width="320" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-light.png" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-light.svg" />
+    <img alt="Feathers shedding from wax wings" width="320" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-light.svg" />
   </picture>
 </p>
 
@@ -62,9 +62,9 @@ vincentjerico@github ~ $ cat now.txt
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-light.png" />
-    <img alt="" width="320" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-light.png" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-light.svg" />
+    <img alt="" width="320" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-light.svg" />
   </picture>
 </p>
 
