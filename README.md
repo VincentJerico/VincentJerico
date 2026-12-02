@@ -105,8 +105,8 @@ vincentjerico@github ~ $ ▮
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/icarus-figure-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/icarus-figure-light.png" />
-    <img alt="Icarus falling, wings spread, head first toward the ground" width="420" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/icarus-figure-light.png" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/icarus-figure-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/icarus-figure-light.svg" />
+    <img alt="Icarus falling, wings spread, head first toward the ground" width="420" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/icarus-figure-light.svg" />
   </picture>
 </p>
