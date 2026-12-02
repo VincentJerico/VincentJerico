@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/icarus-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/icarus-light.png" />
-    <img alt="Icarus falling away from the sun, his wings shedding feathers" width="440" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/icarus-light.png" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/sun-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/sun-light.png" />
+    <img alt="The sun Icarus reached for" width="180" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/sun-light.png" />
   </picture>
 </p>
 
@@ -19,7 +19,7 @@
 
 ## [ ABOUT ]
 
-```yaml
+```
 vincentjerico@github ~ $ whoami
 
   role      : QA Engineer @ BossLabs.AI   # goal → SDET
@@ -34,6 +34,14 @@ vincentjerico@github ~ $ cat now.txt
   Latest: fixed PERF-001 in TaskFlow and re-tested it with k6. Next: the cloud.
 ```
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-light.png" />
+    <img alt="Feathers shedding from wax wings" width="320" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-light.png" />
+  </picture>
+</p>
+
 ## [ STACK ]
 
 | TESTING | AUTOMATION | API | DATA | CLOUD / DEVOPS | SECURITY |
@@ -44,13 +52,21 @@ vincentjerico@github ~ $ cat now.txt
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=playwright,ts,js,nodejs,postman,sqlite,githubactions,docker,git,bash,aws&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=playwright,ts,js,nodejs,postman,sqlite,githubactions,docker,git,bash,aws&theme=light" />
-    <img alt="Playwright, TypeScript, JavaScript, Node.js, Postman, SQLite, GitHub Actions, Docker, Git, Bash, AWS" src="https://skillicons.dev/icons?i=playwright,ts,js,nodejs,postman,sqlite,githubactions,docker,git,bash,aws&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/stack-light.svg" />
+    <img alt="Playwright, TypeScript, JavaScript, Node.js, Postman, SQLite, GitHub Actions, Docker, Git, Bash, AWS" width="592" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/stack-light.svg" />
   </picture>
 </p>
 
 <sub>+ k6 · Vitest · Supertest · Zod · axe-core · OWASP ZAP · Trivy</sub>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-light.png" />
+    <img alt="" width="320" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-light.png" />
+  </picture>
+</p>
 
 ## [ CONTRIBUTIONS ]
 
@@ -67,16 +83,16 @@ vincentjerico@github ~ $ cat now.txt
 <p align="center">
   <a href="mailto:vincentjericoalcuran@gmail.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-1f6feb?style=for-the-badge&logo=gmail&logoColor=white" />
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Email-0969da?style=for-the-badge&logo=gmail&logoColor=white" />
-      <img alt="Email" src="https://img.shields.io/badge/Email-0969da?style=for-the-badge&logo=gmail&logoColor=white" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/badge-email-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/badge-email-light.svg" />
+      <img alt="Email" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/badge-email-light.svg" />
     </picture>
   </a>
   <a href="https://github.com/VincentJerico">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Follow_on_GitHub-1f6feb?style=for-the-badge&logo=github&logoColor=white" />
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Follow_on_GitHub-0969da?style=for-the-badge&logo=github&logoColor=white" />
-      <img alt="Follow on GitHub" src="https://img.shields.io/badge/Follow_on_GitHub-0969da?style=for-the-badge&logo=github&logoColor=white" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/badge-github-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/badge-github-light.svg" />
+      <img alt="Follow on GitHub" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/badge-github-light.svg" />
     </picture>
   </a>
 </p>
@@ -86,3 +102,11 @@ vincentjerico@github ~ $ cat now.txt
 ```
 vincentjerico@github ~ $ ▮
 ```
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/icarus-figure-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/icarus-figure-light.png" />
+    <img alt="Icarus falling, wings spread, head first toward the ground" width="420" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/icarus-figure-light.png" />
+  </picture>
+</p>
