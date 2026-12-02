@@ -38,7 +38,7 @@ vincentjerico@github ~ $ cat now.txt
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-light.svg" />
-    <img alt="Feathers shedding from wax wings" width="320" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-light.svg" />
+    <img alt="Feathers shedding from wax wings" width="800" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-light.svg" />
   </picture>
 </p>
 
@@ -64,7 +64,7 @@ vincentjerico@github ~ $ cat now.txt
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-light.svg" />
-    <img alt="" width="320" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-light.svg" />
+    <img alt="" width="800" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/feathers-light.svg" />
   </picture>
 </p>
 
