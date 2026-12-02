@@ -90,22 +90,6 @@ def sun_svg(ink):
          particles(ink, [(-18, 60, 1.6), (8, 74, 1.2), (26, 58, 1.4), (-4, 92, 1.0), (16, 104, 1.3)], 90))
 
 
-def divider_svg(ink):
-    far = [(30, 30, -20, 0.5, 0.35), (180, 90, 25, 0.45, 0.3), (430, 20, 40, 0.55, 0.4),
-           (760, 100, -30, 0.5, 0.32), (950, 40, 15, 0.45, 0.35)]
-    mid = [(120, 60, 15, 0.75, 0.6), (320, 110, -15, 0.8, 0.65), (560, 50, 30, 0.7, 0.6), (840, 90, -40, 0.75, 0.62)]
-    near = [(240, 30, -35, 1.05, 0.95), (640, 70, 20, 1.15, 1.0), (900, 20, 55, 0.95, 0.9), (110, 110, 60, 0.9, 0.85)]
-    body = "".join(placed(x, y, r, s, feather(ink, 7, 8, "-%d" % (i + 1), op, "bF"))
-                   for i, (x, y, r, s, op) in enumerate(far))
-    body += "".join(placed(x, y, r, s, feather(ink, 6, 7, "-%d" % (i + 6), op, "bN"))
-                    for i, (x, y, r, s, op) in enumerate(mid))
-    body += streaks(ink, [150, 380, 520, 700, 880, 980], 0, 200)
-    body += "".join(placed(x, y, r, s, feather(ink, 5, 6, "-%d" % (i + 11), op))
-                    for i, (x, y, r, s, op) in enumerate(near))
-    body += particles(ink, [(100, 40, 1.4), (300, 150, 1.1), (500, 90, 1.3), (720, 160, 1.0), (930, 120, 1.2)], 90)
-    return '<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200"><defs>%s</defs>%s</svg>' % (FILTERS, body)
-
-
 def stack_svg(ink, tag):
     with open(os.path.join(OUT, "stack-%s.svg" % tag)) as f:
         old = f.read()
@@ -148,10 +132,11 @@ def figure_svg(ink, tag):
 
 
 for ink, tag in ((LIGHT, "light"), (DARK, "dark")):
-    for name, fn in (("sun", sun_svg), ("feathers", divider_svg), ("stack", lambda i: stack_svg(i, tag)),
-                     ("icarus-figure", lambda i: figure_svg(i, tag))):
+    for i, (name, fn) in enumerate((("sun", sun_svg), ("stack", lambda i: stack_svg(i, tag)),
+                                    ("icarus-figure", lambda i: figure_svg(i, tag)))):
+        random.seed(23 + i)
         data = fn(ink)
         with open(os.path.join(OUT, "%s-%s.svg" % (name, tag)), "w") as f:
             f.write(data)
 print("done", {n: os.path.getsize(os.path.join(OUT, "%s-%s.svg" % (n, t)))
-               for n in ("sun", "feathers", "stack", "icarus-figure") for t in ("light", "dark")})
+               for n in ("sun", "stack", "icarus-figure") for t in ("light", "dark")})
