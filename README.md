@@ -23,8 +23,10 @@ vincentjerico@github ~ $ whoami
 
 vincentjerico@github ~ $ cat now.txt
 
-  Latest: fixed PERF-001 in TaskFlow and re-tested it with k6. Next: the cloud.
+  Latest: shipped playwright-ci, a reusable Playwright CI. Template E2E: 296s → 158s.
 ```
+
+Featured: **[playwright-ci](https://github.com/VincentJerico/playwright-ci)**, a reusable GitHub Actions pipeline for Playwright: auto-sharding, cached browsers, a flaky-test gate and test-plan traceability.
 
 ## [ STACK ]
 

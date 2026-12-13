@@ -61,7 +61,7 @@ ABOUT = [
     "  location  : Cavite, Philippines",
     "  contact   : vincentjericoalcuran@gmail.com", "",
     "vincentjerico@github ~ $ cat now.txt", "",
-    "  Latest: fixed PERF-001 in TaskFlow and re-tested it with k6. Next: the cloud.",
+    "  Latest: shipped playwright-ci, a reusable Playwright CI. Template E2E: 296s -> 158s.",
 ]
 COLS = ["TESTING", "AUTOMATION", "API", "DATA", "CLOUD / DEVOPS", "SECURITY"]
 ROWS = [
