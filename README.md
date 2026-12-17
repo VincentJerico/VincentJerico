@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/scene-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/scene-light.svg" />
-    <img alt="VJ — QA engineer. One continuous fall: sun above, feathers drifting over the whole page, Icarus falling at the bottom." width="900" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/scene-light.svg" />
+    <img alt="Vincent Jerico Alcuran — QA engineer. One continuous fall: sun above, feathers drifting over the whole page, Icarus falling at the bottom." width="900" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/scene-light.svg" />
   </picture>
 </p>
 
