@@ -75,10 +75,8 @@ def scene(ink, tag):
     p = []
     # sun (reuse verified animated sun, nested so SMIL runs)
     p.append(nested("sun-%s.svg" % tag, 330, 0, 240, 300, "-120 -120 240 300"))
-    p.append(txt(450, 344, "Hey, I'm VJ", 26, ink, "middle", "bold", fam=SANS))
-    p.append(txt(450, 374, "QA Engineer @ BossLabs.AI · Cavite, Philippines", 13, ink, "middle", fam=SANS))
-    p.append(txt(450, 394, "I like figuring out why things break.", 13, ink, "middle", fam=SANS))
-    p.append(txt(450, 426, "Icarus flew too close to the sun. I fly too close to the edge case.", 13, ink, "middle", "normal", "italic", SANS))
+    p.append(txt(450, 372, "Hey, I'm VJ", 26, ink, "middle", "bold", fam=SANS))
+    p.append(txt(450, 404, "QA Engineer @ BossLabs.AI · Cavite, Philippines", 13, ink, "middle", fam=SANS))
     p.append('<path d="M90,452 L810,452" stroke="#%s" stroke-width="1" opacity="0.25"/>' % ink)
     # ABOUT
     p.append(head(488, "ABOUT", ink))
