@@ -2,12 +2,19 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/scene-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/scene-light.svg" />
-    <img alt="Vincent Jerico Alcuran — QA engineer. One continuous fall: sun above, feathers drifting over the whole page, Icarus falling at the bottom." width="900" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/scene-light.svg" />
+    <img alt="Vincent Jerico Alcuran, QA engineer. One continuous fall: sun above, feathers drifting over the whole page, Icarus falling at the bottom." width="900" src="https://raw.githubusercontent.com/VincentJerico/VincentJerico/main/assets/scene-light.svg" />
   </picture>
 </p>
 
+<p align="center">
+  <a href="https://vincentjerico.vercel.app">Portfolio site</a> ·
+  <a href="https://vincentjerico.github.io/qa-engineering-journey/">QA engineering journey</a> ·
+  <a href="https://github.com/VincentJerico/playwright-ci">playwright-ci</a> ·
+  <a href="mailto:vincentjericoalcuran@gmail.com">Email</a>
+</p>
+
 <details>
-<summary>Read as text · links</summary>
+<summary>Read as text · projects and links</summary>
 
 ## [ ABOUT ]
 
@@ -26,7 +33,19 @@ vincentjerico@github ~ $ cat now.txt
   Latest: shipped playwright-ci, a reusable Playwright CI. Template E2E: 296s → 158s.
 ```
 
-Featured: **[playwright-ci](https://github.com/VincentJerico/playwright-ci)**, a reusable GitHub Actions pipeline for Playwright: auto-sharding, cached browsers, a flaky-test gate and test-plan traceability.
+## [ PROJECTS ]
+
+| Project | What it is |
+|---|---|
+| [qa-engineering-journey](https://github.com/VincentJerico/qa-engineering-journey) | 91 manual cases and 108 automated tests, each test traced to a written case, across 9 practice areas |
+| [playwright-framework-template](https://github.com/VincentJerico/playwright-framework-template) | A Playwright and TypeScript starter: 107 tests on Chromium, Firefox, WebKit and mobile Chrome |
+| [api-testing-framework](https://github.com/VincentJerico/api-testing-framework) | Typed API tests with Zod contracts and cleanup that fails the test if anything is left behind |
+| [taskflow-under-test](https://github.com/VincentJerico/taskflow-under-test) | An app I built to test: 4 planted bugs caught, plus a real stored XSS found by a test audit |
+| [accessibility-testing](https://github.com/VincentJerico/accessibility-testing) | A WCAG 2.2 AA audit: axe-core found 0 violations, the keyboard and manual audit found 7 failures |
+| [security-testing](https://github.com/VincentJerico/security-testing) | Defensive checks against OWASP Juice Shop, with every finding pinned by a test |
+| [performance-testing](https://github.com/VincentJerico/performance-testing) | k6 tests that found logins stalling every other request; fixed, and gated every night |
+| [playwright-ci](https://github.com/VincentJerico/playwright-ci) | The reusable GitHub Actions pipeline behind these suites: cached browsers, sharding, a flaky-test gate |
+| [portfolio](https://github.com/VincentJerico/portfolio) | The source of [vincentjerico.vercel.app](https://vincentjerico.vercel.app), tested like a product |
 
 ## [ STACK ]
 
